@@ -121,7 +121,7 @@ Building AI-Powered, Scalable & Impactful Software Solutions While Solving Real-
 <td>
 
 <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,opencv" />
-<img src="https://go-skill-icons.vercel.app/api/icons?i=numpy,pandas,matplotlib,sklearn,jupyter" />
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/numpy/numpy-original.svg" height="48" alt="NumPy" title="NumPy" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" height="48" alt="Pandas" title="Pandas" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/matplotlib/matplotlib-original.svg" height="48" alt="Matplotlib" title="Matplotlib" /> <img src="https://skillicons.dev/icons?i=sklearn" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/jupyter/jupyter-original.svg" height="48" alt="Jupyter" title="Jupyter" />
 
 </td>
 </tr>
@@ -131,7 +131,7 @@ Building AI-Powered, Scalable & Impactful Software Solutions While Solving Real-
 <td>
 
 <img src="https://skillicons.dev/icons?i=jest" />
-<img src="https://go-skill-icons.vercel.app/api/icons?i=selenium" />
+<img src="https://skillicons.dev/icons?i=selenium" />
 
 </td>
 </tr>
@@ -141,7 +141,7 @@ Building AI-Powered, Scalable & Impactful Software Solutions While Solving Real-
 <td>
 
 <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,figma" />
-<img src="https://go-skill-icons.vercel.app/api/icons?i=langchain,n8n" />
+<img src="https://cdn.simpleicons.org/langchain/7FC8FF" height="48" alt="LangChain" title="LangChain" /> <img src="https://cdn.simpleicons.org/n8n/EA4B71" height="48" alt="n8n" title="n8n" />
 
 </td>
 </tr>
