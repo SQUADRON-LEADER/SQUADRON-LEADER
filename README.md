@@ -181,9 +181,9 @@ Building AI-Powered, Scalable & Impactful Software Solutions While Solving Real-
 </a>
 <a href="https://github.com/SQUADRON-LEADER">
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="https://yourinsights.vercel.app/api/insight?username=SQUADRON-LEADER&theme=github_dark&graph=true&languages=true&streak=true&stats=true&header=true&summary=true&profile=true">
-<source media="(prefers-color-scheme: light)" srcset="https://yourinsights.vercel.app/api/insight?username=SQUADRON-LEADER&theme=github_light&graph=true&languages=true&streak=true&stats=true&header=true&summary=true&profile=true">
-<img src="https://yourinsights.vercel.app/api/insight?username=SQUADRON-LEADER&theme=radical&graph=true&languages=true&streak=true&stats=true&header=true&summary=true&profile=true" alt="GitHub Card" width="850" /></a>
+<source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SQUADRON-LEADER/SQUADRON-LEADER/output/insight-dark.svg">
+<source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/SQUADRON-LEADER/SQUADRON-LEADER/output/insight-light.svg">
+<img src="https://raw.githubusercontent.com/SQUADRON-LEADER/SQUADRON-LEADER/output/insight-dark.svg" alt="GitHub Card" width="850" /></a>
 </picture>
 </a>
   
