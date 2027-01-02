@@ -78,6 +78,14 @@ jobs:
 
 
 
+      # Cache the insights card: the live API is too slow for GitHub's image proxy
+      - name: Fetch insights cards
+        run: |
+          for t in dark light; do
+            curl -fsS --retry 5 --retry-all-errors --max-time 60 -o dist/insight-$t.svg "https://yourinsights.vercel.app/api/insight?username=${{ github.repository_owner }}&theme=github_$t&graph=true&languages=true&streak=true&stats=true&header=true&summary=true&profile=true"
+            grep -q '<svg' dist/insight-$t.svg
+          done
+
       # Step 3: Deploy the generated files to the 'output' branch
 
       - name: Deploy to Output Branch
