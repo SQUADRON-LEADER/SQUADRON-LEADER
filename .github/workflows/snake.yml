@@ -48,6 +48,9 @@ jobs:
 
 
 
+      # Create dist as the runner user, else the snk container makes it root-owned
+      - run: mkdir -p dist
+
       # Step 2: Generate the snake animations
 
       - name: Generate GitHub Contributions Snake Animations
